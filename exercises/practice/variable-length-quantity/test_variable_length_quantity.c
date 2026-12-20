@@ -1,6 +1,6 @@
 #include "test-framework/unity.h"
 #include "variable_length_quantity.h"
-
+/* Capacity of the buffer used to store encoded output in tests. */
 #define BUFFER_SIZE (100)
 
 void setUp(void)
